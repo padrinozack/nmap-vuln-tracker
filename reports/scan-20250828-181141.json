@@ -1,0 +1,67 @@
+[
+  {
+    "ip": "45.33.32.156",
+    "hostname": "scanme.nmap.org",
+    "port": 7,
+    "proto": "tcp",
+    "state": "filtered",
+    "service": "echo",
+    "product": "",
+    "version": "",
+    "extrainfo": "",
+    "scripts": []
+  },
+  {
+    "ip": "45.33.32.156",
+    "hostname": "scanme.nmap.org",
+    "port": 19,
+    "proto": "tcp",
+    "state": "filtered",
+    "service": "chargen",
+    "product": "",
+    "version": "",
+    "extrainfo": "",
+    "scripts": []
+  },
+  {
+    "ip": "45.33.32.156",
+    "hostname": "scanme.nmap.org",
+    "port": 22,
+    "proto": "tcp",
+    "state": "open",
+    "service": "ssh",
+    "product": "",
+    "version": "",
+    "extrainfo": "",
+    "scripts": []
+  },
+  {
+    "ip": "45.33.32.156",
+    "hostname": "scanme.nmap.org",
+    "port": 80,
+    "proto": "tcp",
+    "state": "open",
+    "service": "http",
+    "product": "",
+    "version": "",
+    "extrainfo": "",
+    "scripts": [
+      {
+        "id": "http-csrf",
+        "output": "\nSpidering limited to: maxdepth=3; maxpagecount=20; withinhost=scanme.nmap.org\n  Found the following possible CSRF vulnerabilities: \n    \n    Path: http://scanme.nmap.org:80/\n    Form id: nst-head-search\n    Form action: /search/\n    \n    Path: http://scanme.nmap.org:80/\n    Form id: nst-foot-search\n    Form action: /search/\n"
+      },
+      {
+        "id": "http-enum",
+        "output": "\n  /images/: Potentially interesting directory w/ listing on 'apache/2.4.7 (ubuntu)'\n"
+      },
+      {
+        "id": "http-dombased-xss",
+        "output": "Couldn't find any DOM based XSS."
+      },
+      {
+        "id": "http-stored-xss",
+        "output": "Couldn't find any stored XSS vulnerabilities."
+      }
+    ]
+  }
+]

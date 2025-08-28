@@ -1,0 +1,11 @@
+﻿nmap_path: ""
+db_path: "nmap_tracker.db"
+output_dir: "C:\\Users\\Zack\\Downloads\\nmap-vuln-tracker\\scans"
+
+targets:
+  - "192.168.56.0/24"
+
+scan_profiles:
+  quick: "-sV -T4 --top-ports 1000 --script=vuln"
+  full-tcp: "-sV -T4 -p- --script=vuln"
+  udp-top: "-sU -T4 --top-ports 200"

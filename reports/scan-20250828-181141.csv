@@ -1,0 +1,5 @@
+ip,hostname,port,proto,state,service,product,version,extrainfo,scripts
+45.33.32.156,scanme.nmap.org,7,tcp,filtered,echo,,,,[]
+45.33.32.156,scanme.nmap.org,19,tcp,filtered,chargen,,,,[]
+45.33.32.156,scanme.nmap.org,22,tcp,open,ssh,,,,[]
+45.33.32.156,scanme.nmap.org,80,tcp,open,http,,,,"[{""id"": ""http-csrf"", ""output"": ""\nSpidering limited to: maxdepth=3; maxpagecount=20; withinhost=scanme.nmap.org\n  Found the following possible CSRF vulnerabilities: \n    \n    Path: http://scanme.nmap.org:80/\n    Form id: nst-head-search\n    Form action: /search/\n    \n    Path: http://scanme.nmap.org:80/\n    Form id: nst-foot-search\n    Form action: /search/\n""}, {""id"": ""http-enum"", ""output"": ""\n  /images/: Potentially interesting directory w/ listing on 'apache/2.4.7 (ubuntu)'\n""}, {""id"": ""http-dombased-xss"", ""output"": ""Couldn't find any DOM based XSS.""}, {""id"": ""http-stored-xss"", ""output"": ""Couldn't find any stored XSS vulnerabilities.""}]"

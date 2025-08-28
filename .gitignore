@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+scans/
+*.pyc
+*.xml
+*.out.txt
+*.err.txt
